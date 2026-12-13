@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   keywords: ["speed test", "internet speed", "download speed", "upload speed", "ping", "jitter", "network test"],
   authors: [{ name: "Pulse" }],
   icons: {
-    icon: "/icon.svg",
+    icon: "/icon.png",
   },
   openGraph: {
     title: "Pulse — Internet Speed Test",
